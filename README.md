@@ -7,8 +7,11 @@
 請前往 **[Releases 頁面](https://github.com/raystseng/hanyeok-studio-releases/releases/latest)** 下載對應系統的安裝檔：
 
 - **macOS (Apple Silicon M1–M4)**：下載 `HanYeok-Studio-*-mac-arm64.dmg`
+- **macOS (Intel 舊款晶片)**：下載 `HanYeok-Studio-*-mac-x64.dmg`
 - **Windows (x64)**：下載 `HanYeok-Studio-*-win-x64.exe`
 
+> 不確定自己的 Mac 是哪一種晶片？點左上角  →「關於這台 Mac」，看到 **Apple M1/M2/M3/M4** 就下載 `arm64`，看到 **Intel** 就下載 `x64`。
+>
 > 其餘檔案（`.zip`、`.blockmap`、`latest-mac.yml`、`latest.yml`）是供應用程式自動更新與差量下載使用，一般使用者**不需要**手動下載；`Source code` 為 GitHub 自動附加，裡面只有這份說明文件，不含應用程式原始碼。
 
 ## 首次開啟說明（未簽章應用程式）
