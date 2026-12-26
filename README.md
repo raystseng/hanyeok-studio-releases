@@ -2,18 +2,30 @@
 
 本儲存庫僅提供 **韓譯札記（HanYeok Studio）** 的官方封裝安裝檔與自動更新資訊（`latest.yml` / `latest-mac.yml`），**不包含應用程式原始碼或任何個人資料**。
 
-## 下載安裝檔
+## 該下載哪個檔案？
 
-請前往右側 **[Releases 頁面](https://github.com/raystseng/hanyeok-studio-releases/releases/latest)** 下載對應系統版本：
+請前往 **[Releases 頁面](https://github.com/raystseng/hanyeok-studio-releases/releases/latest)** 下載對應系統的安裝檔：
 
-- **macOS (Apple Silicon arm64)**：`HanYeok-Studio-*-mac-arm64.dmg`
-- **Windows (x64)**：`HanYeok-Studio-*-win-x64.exe`
+- **macOS (Apple Silicon M1–M4)**：下載 `HanYeok-Studio-*-mac-arm64.dmg`
+- **Windows (x64)**：下載 `HanYeok-Studio-*-win-x64.exe`
+
+> 其餘檔案（`.zip`、`.blockmap`、`latest-mac.yml`、`latest.yml`）是供應用程式自動更新與差量下載使用，一般使用者**不需要**手動下載；`Source code` 為 GitHub 自動附加，裡面只有這份說明文件，不含應用程式原始碼。
 
 ## 首次開啟說明（未簽章應用程式）
 
-- **macOS**：首次開啟請在應用程式圖示上按右鍵 →「打開」（或至「系統設定 → 隱私權與安全性」點選「仍要打開」）。
-- **Windows**：若出現 Microsoft Defender SmartScreen 提示，請點選「其他資訊 → 仍要執行」。
+### macOS
+若打開時出現 **「韓譯札記.app」已損毀，無法打開** 的提示，這並非檔案損毀，而是 macOS 對瀏覽器下載且未經過 Apple 付費公證 App 的安全攔截。請依以下步驟操作一次即可：
+
+1. 將 **`韓譯札記.app`** 拖進「**應用程式（Applications）**」資料夾。
+2. 打開「終端機（Terminal）」，貼上以下指令並按 Enter：
+   ```bash
+   xattr -cr /Applications/韓譯札記.app
+   ```
+3. 完成後即可直接雙擊開啟（之後不會再跳出警告）。
+
+### Windows
+若出現 Microsoft Defender SmartScreen 提示，請點選「**其他資訊 → 仍要執行**」。
 
 ## 自動更新
 
-安裝後，應用程式會於背景自動偵測本發布區的新版本並提示更新。
+安裝完成後，應用程式會在背景自動偵測本發布區的新版本並提示更新。
